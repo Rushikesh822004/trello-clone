@@ -58,7 +58,6 @@ app.get("/", (req, res) => {
 });
 
 // ✅ MongoDB Connection (FIXED)
-console.log("MONGO_URI =", process.env.MONGO_URI);
 const connectDB = async () => {
   try 
   {
