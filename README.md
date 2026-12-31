@@ -85,4 +85,4 @@ The workflow expects repository secrets for Docker Hub authentication and EC2 de
 
 ## Configuration and Security
 
-Keep database URIs, JWT secrets, Docker credentials, and SSH keys outside source control. Use unique production secrets and review API authorization before deploying the application publicly.
+Keep database URIs, JWT secrets, Docker credentials, and SSH keys outside source control. Use unique production secrets. The board routes use authentication and ownership checks, but the task routes currently do not enforce equivalent authentication or board-ownership checks. Add and test those controls before public deployment.
