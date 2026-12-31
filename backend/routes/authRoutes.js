@@ -8,16 +8,11 @@ const router = express.Router();
 // Register
  router.post("/register", async (req, res) => {
 
-  console.log("========== REGISTER ==========");
-  console.log(req.body);
-
   try {
 
     const { email, password } = req.body;
 
     const existingUser = await User.findOne({ email });
-
-    console.log("Existing User:", existingUser);
 
     if (existingUser) {
       return res.status(400).json({
